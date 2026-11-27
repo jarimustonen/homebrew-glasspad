@@ -1,19 +1,19 @@
 class Glasspad < Formula
   desc "AI-friendly HTML/Markdown-artifact publisher: hand it markdown, get a URL — config-driven loopback or hosted, each page in a null-origin sandboxed iframe for dashboards, charts, and interactive UIs."
   homepage "https://github.com/jarimustonen/glasspad"
-  version "0.20.0"
+  version "0.20.1"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/jarimustonen/glasspad/releases/download/v0.20.0/glasspad-aarch64-apple-darwin.tar.xz"
-    sha256 "1d895c8db0e0985a09bbb44e42299e1719f7481df3eabeb7d778e74112d5f45e"
+    url "https://github.com/jarimustonen/glasspad/releases/download/v0.20.1/glasspad-aarch64-apple-darwin.tar.xz"
+    sha256 "6ec50f70f7adb784267df49017c6aa52c8c215bdc976097769af759e3ab11e1e"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/jarimustonen/glasspad/releases/download/v0.20.0/glasspad-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5eb0337cfdaa45e0154fd08854ff06a35b03642da8fb8f3ec842644c87116383"
+      url "https://github.com/jarimustonen/glasspad/releases/download/v0.20.1/glasspad-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3e8770fb465040ba78c17cc798d822ef4e9781b14d1a992c041702074f3e954e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jarimustonen/glasspad/releases/download/v0.20.0/glasspad-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "3e7ac5b26fc0da853fcb3a3bf8f675a6f5a520e13dcc4108eba1998e63943aca"
+      url "https://github.com/jarimustonen/glasspad/releases/download/v0.20.1/glasspad-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "834687d99d64e94ed76ce8122fd8ee0d068859b71c135bc2d982afa6113d4038"
     end
   end
   license "MIT"
